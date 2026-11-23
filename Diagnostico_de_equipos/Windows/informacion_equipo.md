@@ -56,7 +56,8 @@ Se utilizaron los siguientes comandos de manera general:
 Los comandos anteriormente citados funcionaron dentro de la línea de comandos (CMD), mostrando información sobre esta misma. 
 El comando ```msinfo32``` fue útil para abrir una ventana de llamada _"información del sistema"_, la cuál como GUI es más sencilla de interpretar siendo usuario.
 
-![Información del sistema](./Captura de pantalla 2026-11-22 201904.png)
+<img width="1777" height="882" alt="Captura de pantalla 2026-11-22 201904" src="https://github.com/user-attachments/assets/41fa9216-8eed-4253-bf28-30a60de3fc8a" />
+
 
 ## Conclusion
 Los comandos utilizados en estas pruebas permitieron identificar características básicas de una PC, cuya finalidad es detectar sus capacidades de compatibilidad, estado del equipo, información sobre su hardware y además poder analizar como es que se comporta en sus configuraciones de red, o al establecer una conexión con algún servidor.
