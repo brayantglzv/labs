@@ -15,4 +15,15 @@ Este es un espacio enfocado en documentar pruebas técnicas de redes, las cuále
 5. Documentar incidencias más comunes (troubleshooting) que reportan usuarios de una red.
 6. Realización de pruebas o testing de herramientas de diagnóstico y uso de red.  
 7. Configuración de entornos de red. 
+8. Conmutación y segmentación de redes para aislar áreas dentro de una LAN. 
+9. Demostrar como funciona el enrutamiento por medio de rutas estáticas y protocolos de enrutamiento dinámico (OSPF, EIGRP, BGP). 
+10. Análisis de tráfico y protocolos mediante la captura de datos empleando Wireshark para la comprensión de los protocolos TCP, UPD, HTTP, ARP, ICMP.  
 </div>
+
+## Indice
+
+| Nombre | Descripcion |
+|  :-- | :-- |
+| [1 Comandos_de_red](Diagnostico_de_redes) | Documentación de comandos de red para diagnóstico
+| [2 Diagnostico_disp.](Diagnostico_de_redes) | Diagnóstico básico de red en dispositivos
+| [1 Comandos_de_red](Diagnostico_de_redes) | Documentación de comandos de red para diagnóstico
