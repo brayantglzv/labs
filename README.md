@@ -4,9 +4,10 @@
 Este es un espacio destinado únicamente para el desarrollo, investigación y documentación técnica de laboratorios prácticos. En estas quiero destacar las siguientes temáticas. 
 
 *  **Configuración | Diseño | Simulación de redes 📡**
-	* Active Directory,
-	* DNS,
-	* DHCP,
+	* Networking y protocolos.
+	* OSI, TCP/IP
+	* Switching (VLAN, STP, LACP)
+	* Servicios de red (DNS. DHCP, NAT)
 	* Análisis de tráfico de red.
 	
 * **Implementación de servicios en la nube ☁️**
@@ -17,6 +18,8 @@ Este es un espacio destinado únicamente para el desarrollo, investigación y do
 * **Distribución | Despliegue de Sistemas Operativos 🪟🐧**
 	* Despliegue,
 	* Actualizaciones. 
+	* Active Directory
+	* Windows Server. 
 
 ## Objetivos.
 <div style = "text-align:justify;">
