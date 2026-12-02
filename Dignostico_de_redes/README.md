@@ -13,5 +13,5 @@ Este es un espacio enfocado en documentar pruebas técnicas de redes, las cuále
 3. Visualizar comportamientos de tráfico de red empleando herramientas como Wireshark. 
 4. Diseñar la topología de red de un espacio determinado como una casa u oficina para demostrar como se conectan los dispositivos y cómo viajan los datos dentro de una red. 
 5. Documentar incidencias más comunes (troubleshooting) que reportan usuarios de una red.
-6.   
+6. Realización de pruebas o testing de herramientas de diagnóstico y uso de red.  
 </div>
